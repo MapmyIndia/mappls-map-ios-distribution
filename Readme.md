@@ -47,6 +47,10 @@ Install `MapplsMap` with [CocoaPods](#cocoapods) or [Swift Package Manager](#swi
 
 ### CocoaPods
 
+
+> [!WARNING]
+> **CocoaPods deprecated:** After the 7.0.3 release, CocoaPods distribution is deprecated. Prefer Swift Package Manager for future installs and updates.
+
 The `MapplsMap` pod contains only the `MapplsMap` framework. Add the `MapplsAPICore` and `MapplsAPIKit` pods it needs as well. If either one is missing, the app crashes at launch with `dyld: Library not loaded: @rpath/MapplsAPICore.framework/MapplsAPICore` (or `MapplsAPIKit`).
 
 1. If your project has no `Podfile` yet, run `pod init` in the folder that contains your `.xcodeproj`.
